@@ -59,7 +59,8 @@ I have 3 rules when it comes to using AI:
 1. Don't leave things up to chance.
 2. Always do it yourself if you know you can do it better.
 3. If it breaks your principles, don't use it.
-4. If any of these rules are broken, don't use it.
+
+If any of these rules are broken, don't use it.
 
 > The gods gave you two hands, and you use them both to slam nonsense on your keyboard. I can respect that.
 
